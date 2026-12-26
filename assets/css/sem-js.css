@@ -1,0 +1,16 @@
+/* Usado só quando o JavaScript está desligado. */
+.menu-botao { display: none; }
+@media (max-width: 61.99rem) {
+  .topo { position: absolute; }
+  .menu { position: static; height: auto; padding: 0; visibility: visible; clip-path: none; background: none; color: inherit; overflow: visible; }
+  .menu-lista { display: none; }
+  .menu-extra { display: none; }
+}
+@media (min-width: 62rem) {
+  .paineis { display: grid; grid-template-columns: 1fr 1fr; height: auto; }
+  .painel { display: grid; }
+  .painel-arte { position: static; opacity: 1; transform: none; }
+  .painel-texto { position: static; height: auto; }
+  .painel-texto > .ico { display: none; }
+  .painel .painel-corpo { width: auto; opacity: 1; visibility: visible; }
+}
