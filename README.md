@@ -24,6 +24,7 @@ Depois envie ao GitHub tanto o `src/` quanto os arquivos gerados. O GitHub Pages
 | Animações | `src/css/70-animacoes.css` e `src/js/movimento.js` |
 | Cabeçalho, rodapé, botões, FAQ | `src/componentes.mjs` e `src/css/30-componentes.css` |
 | Ilustrações e ícones | `src/arte.mjs` |
+| Fotografias | `assets/img/fotos/` (origem em `CREDITOS.md`) |
 | Imagens de compartilhamento | `node tools/og.mjs` (requer Playwright) |
 
 `damy-rh-symbol.png` é o símbolo original e não deve ser alterado. As versões em `assets/img/` são recortes otimizados dele, com a mesma proporção.
@@ -48,6 +49,7 @@ Sem formulário, cookies, analytics, armazenamento local ou requisições a terc
 - Nome empresarial ou CNPJ e identificação da responsável nos documentos legais.
 - Canal para pedidos de titulares de dados e prazo de conservação das conversas. Os textos legais precisam de validação jurídica.
 - Formato de atendimento e região, hoje descritos como "a combinar".
+- Fotos reais da Damaris e do trabalho, para substituir as de banco de imagens.
 - Alcance real de cada serviço e respostas das perguntas frequentes.
 
 Fontes: Playfair Display e Manrope, licença SIL Open Font (textos em `assets/fonts/`).

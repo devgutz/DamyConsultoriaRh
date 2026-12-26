@@ -52,8 +52,10 @@
     .trilha-ativa { stroke-dasharray: 1; animation: traco linear both; animation-timeline: --trilha; animation-range: cover 20% cover 60%; }
     .hero-arte { animation: afasta linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
     @keyframes afasta { to { transform: translateY(3.5rem); } }
-    .sobre-arte .arte { animation: flutua linear both; animation-timeline: view(); }
-    @keyframes flutua { from { transform: translateY(1.8rem); } to { transform: translateY(-1.8rem); } }
+    .sobre-losango { animation: flutua linear both; animation-timeline: view(); }
+    @keyframes flutua { from { transform: translateY(3rem); } to { transform: translateY(-3rem); } }
+    .foto { animation: aproxima linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; }
+    @keyframes aproxima { from { object-view-box: inset(9%); } to { object-view-box: inset(0%); } }
     .chamada-linhas { animation: abre linear both; animation-timeline: view(); }
     @keyframes abre { from { transform: scale(1.35); } to { transform: scale(1); } }
   }

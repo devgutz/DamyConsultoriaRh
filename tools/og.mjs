@@ -7,7 +7,7 @@ import { arteHero, arteEstruturacao, arteRecrutamento, arteTreinamento, arteLide
 const { chromium } = createRequire(import.meta.url)('playwright');
 const b64 = (p) => readFileSync(new URL(`../${p}`, import.meta.url)).toString('base64');
 const cartoes = {
-  inicio: ['Pessoas bem desenvolvidas transformam empresas.', arteHero(), '#20352d', '#f5f0e6'],
+  inicio: ['Pessoas bem desenvolvidas transformam empresas.', arteHero(`data:image/webp;base64,${b64('assets/img/fotos/inicio-700.webp')}`), '#20352d', '#f5f0e6'],
   estruturacao: ['Estruturação de RH', arteEstruturacao(false), '#ebe2d1', '#20352d'],
   recrutamento: ['Recrutamento e seleção', arteRecrutamento(4), '#20352d', '#f5f0e6'],
   treinamento: ['Treinamento e desenvolvimento', arteTreinamento(), '#ebe2d1', '#20352d'],

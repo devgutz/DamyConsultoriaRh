@@ -1,5 +1,5 @@
 import { arteLiderancas } from '../arte.mjs';
-import { botaoWa, titulo, faq, migalhas, relacionados, chamada } from '../componentes.mjs';
+import { botaoWa, titulo, faq, migalhas, relacionados, chamada, foto } from '../componentes.mjs';
 
 export default {
   id: 'liderancas', arquivo: 'desenvolvimento-de-liderancas.html', assunto: 'liderancas', temaTopo: 'escuro',
@@ -33,7 +33,7 @@ ${titulo(['Ninguém nasce', 'sabendo liderar.'], 't', 'titulo-s')}
 </div></div></section>
 
 <section class="secao" aria-labelledby="c"><div class="caixa ciclo-grade">
-<div data-revela><h2 id="c" class="titulo-2">Do contexto à aplicação</h2><p>Público, temas e forma de acompanhamento são definidos antes de começar, conforme os objetivos e o estágio da empresa.</p></div>
+<div data-revela><h2 id="c" class="titulo-2">Do contexto à aplicação</h2><p>Público, temas e forma de acompanhamento são definidos antes de começar, conforme os objetivos e o estágio da empresa.</p>${foto(r, 'liderancas', 'Homem em pé conduz uma conversa com a equipe ao lado de um quadro com notas.', [1200, 900], 'foto-gota')}</div>
 <ol class="ciclo">
 <li data-revela><h3>Contexto</h3><p>Entendemos o papel dos líderes e os desafios que surgem nas equipes.</p></li>
 <li data-revela><h3>Foco</h3><p>Priorizamos as práticas de comunicação e gestão que faz sentido trabalhar agora.</p></li>

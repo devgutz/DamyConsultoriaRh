@@ -12,6 +12,10 @@ export const link = (href, texto, classe = 'link') => `<a class="${classe}" href
 export const titulo = (linhas, id, classe = '') =>
   `<h1 id="${id}" class="titulo-1 ${classe}">${linhas.map((l) => `<span class="linha"><span>${l}</span></span>`).join(' ')}</h1>`;
 
+// Fotografia com duas larguras. Arquivos em assets/img/fotos/.
+export const foto = (r, nome, alt, [w, h], classe = '', tamanhos = '(min-width: 60rem) 34rem, 92vw') =>
+  `<img class="foto ${classe}" src="${r}assets/img/fotos/${nome}-1200.webp" srcset="${r}assets/img/fotos/${nome}-640.webp 640w, ${r}assets/img/fotos/${nome}-1200.webp 1200w" sizes="${tamanhos}" width="${w}" height="${h}" alt="${alt}" loading="lazy" decoding="async">`;
+
 const marca = (r, destino, extra = '') => `<a class="marca" href="${destino}"${extra}>
 <span class="marca-simbolo"><img src="${r}assets/img/damy-simbolo-p.webp" alt="" width="178" height="136"></span>
 <span class="marca-nome"><strong>Damy</strong><small>Consultoria de RH</small></span><span class="sr">, página inicial</span></a>`;
@@ -52,7 +56,7 @@ export const rodape = ({ r, id, assunto }) => {
 <nav aria-labelledby="rod-site"><h2 id="rod-site">A consultoria</h2><ul><li><a href="${h}#sobre">Sobre a Damy</a></li><li><a href="${h}#como-funciona">Como trabalhamos</a></li><li><a href="${h}#diferenciais">Diferenciais</a></li><li><a href="${h}#duvidas">Dúvidas frequentes</a></li></ul></nav>
 <div><h2>Contato</h2><ul><li><a href="${wa(assunto)}" target="_blank" rel="noopener noreferrer">WhatsApp ${site.telefone}<span class="sr"> (abre em nova aba)</span></a></li><li><a href="${r}politica-de-privacidade.html">Política de Privacidade</a></li><li><a href="${r}termos-de-uso.html">Termos de Uso</a></li></ul></div>
 </div>
-<div class="rodape-fim"><p>© <span data-ano="${site.anoInicial}">${site.anoInicial}</span> ${site.nome}. Todos os direitos reservados.</p><p>Site por <a href="${site.credito.url}" target="_blank" rel="noopener">${site.credito.nome}<span class="sr"> (abre em nova aba)</span></a></p></div>
+<div class="rodape-fim"><p>© <span data-ano="${site.anoInicial}">${site.anoInicial}</span> ${site.nome}. Todos os direitos reservados.</p><p>Site por ${site.credito.url ? `<a href="${site.credito.url}" target="_blank" rel="noopener">${site.credito.nome}<span class="sr"> (abre em nova aba)</span></a>` : `<strong>${site.credito.nome}</strong>`}</p></div>
 </div>
 </footer>
 <a class="flutuante" data-flutuante href="${wa(assunto)}" target="_blank" rel="noopener noreferrer">${ico.whatsapp}<span class="flutuante-texto">Conversar</span><span class="sr">com a Damy no WhatsApp (abre em nova aba)</span></a>`;

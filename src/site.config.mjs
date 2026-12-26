@@ -11,7 +11,8 @@ export const site = {
   telefoneInternacional: '+55 11 96745-0869',
   anoInicial: 2026,
   atualizadoEm: '2026-12-26',
-  credito: { nome: 'DevGutz', url: 'https://gustavoarodrigues.com.br/' },
+  // Preencha url com o endereço oficial para o crédito virar link.
+  credito: { nome: 'DevGutz', url: '' },
 };
 
 // Mensagens que chegam prontas no WhatsApp, por assunto.

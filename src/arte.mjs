@@ -51,7 +51,7 @@ const haste = (x, y, e, cor, cls = '', espelho = false) =>
   `<g transform="translate(${x} ${y}) scale(${espelho ? -e : e} ${e})"><path class="${cls}" d="M0 0C-2-34 4-66-20-94c34 6 54 38 40 84Z" fill="${cor}"/></g>`;
 
 // Hero da página inicial: pessoas em janelas que se encaixam, unidas pelo losango.
-export const arteHero = () => {
+export const arteHero = (foto) => {
   const [a, b, c] = [uid('h'), uid('h'), uid('h')];
   return svg(640, 700, 'arte-hero', `
 <defs>
@@ -62,7 +62,7 @@ export const arteHero = () => {
 ${losango(310, 350, 760, `class="a-traco" pathLength="1" fill="none" stroke="${COR.creme}" stroke-width="2"`)}
 <path class="a-traco a-t2" pathLength="1" d="M310 24v652" fill="none" stroke="${COR.creme}" stroke-width="2"/>
 <path class="a-traco a-t2" pathLength="1" d="M276 24h68M276 676h68" fill="none" stroke="${COR.creme}" stroke-width="2"/>
-<g class="a-peca a-p1"><g clip-path="url(#${a})"><path d="M0 0h320v440H0Z" fill="${COR.terra}"/><circle cx="220" cy="130" r="120" fill="${COR.terra3}" opacity=".45"/>${pessoa({ x: 38, y: 106, e: 2.46, ...P.bia, roupa: COR.creme, gola: COR.areia, cls: 'a-respira' })}</g></g>
+<g class="a-peca a-p1"><g clip-path="url(#${a})"><path d="M0 0h320v440H0Z" fill="${COR.terra}"/><image href="${foto}" x="20" y="25" width="280" height="400" preserveAspectRatio="xMidYMid slice"/></g></g>
 <g class="a-peca a-p2"><g clip-path="url(#${b})"><path d="M320 60h300v240H320Z" fill="${COR.salvia2}"/>${losango(470, 180, 360, `fill="${COR.salvia}" opacity=".5"`)}${pessoa({ x: 338, y: 112, e: 1.5, ...P.caio, roupa: COR.verde3, cls: 'a-respira a-r2' })}${pessoa({ x: 456, y: 134, e: 1.34, ...P.ana, roupa: COR.terra2, gola: COR.terra3, cls: 'a-respira' })}</g></g>
 <g class="a-peca a-p3"><g clip-path="url(#${c})"><path d="M320 320h300v320H320Z" fill="${COR.areia}"/><path d="M320 640V480a160 160 0 0 1 160 160Z" fill="${COR.creme2}"/>${pessoa({ x: 366, y: 378, e: 2.06, ...P.fabi, roupa: COR.terra2, gola: COR.creme, cls: 'a-respira a-r2' })}</g></g>
 <g class="a-peca a-p4"><path d="M80 440h220v130a90 90 0 0 1-90 90H80Z" fill="${COR.verde3}"/><path d="M110 630v-44h48v-44h48v-44h64" fill="none" stroke="${COR.creme}" stroke-width="3"/>${haste(136, 584, .5, COR.terra3, 'a-haste')}${haste(184, 540, .5, COR.salvia2, 'a-haste')}</g>`);
@@ -114,17 +114,6 @@ export const arteLiderancas = () => {
 <g stroke="${COR.creme}" stroke-width="2" fill="none"><path class="a-traco" pathLength="1" d="M320 290L96 132"/><path class="a-traco" pathLength="1" d="M320 290L544 132"/><path class="a-traco a-t2" pathLength="1" d="M320 290L96 448"/><path class="a-traco a-t2" pathLength="1" d="M320 290L544 448"/></g>
 ${roda(96, 132, 72, COR.salvia2, P.caio, COR.verde3, 1)}${roda(544, 132, 72, COR.areia, P.bia, COR.verde, 2)}${roda(96, 448, 72, COR.areia, P.fabi, COR.terra2, 3)}${roda(544, 448, 72, COR.salvia2, P.edu, COR.creme, 4)}
 <clipPath id="${a}"><path d="M200 430V260a120 120 0 0 1 240 0v170Z"/></clipPath><g clip-path="url(#${a})"><path d="M200 130h240v300H200Z" fill="${COR.verde}"/>${losango(320, 262, 300, `fill="${COR.verde3}"`)}${pessoa({ x: 218, y: 172, e: 2.04, ...P.duda, roupa: COR.terra3, gola: COR.creme, cls: 'a-respira a-r2' })}</g>`);
-};
-
-// Sobre: uma conversa entre duas pessoas.
-export const arteSobre = () => {
-  const [a, b] = [uid('s'), uid('s')];
-  return svg(620, 620, 'arte-sobre', `
-<clipPath id="${a}"><path d="M20 600V300a140 140 0 0 1 280 0v300Z"/></clipPath><clipPath id="${b}"><path d="M320 600V340a140 140 0 0 1 280 0v260Z"/></clipPath>
-<g class="a-peca a-p1"><g clip-path="url(#${a})"><path d="M20 160h280v440H20Z" fill="${COR.salvia}"/>${pessoa({ x: 46, y: 270, e: 2.28, ...P.duda, roupa: COR.verde, gola: COR.terra3 })}<path d="M20 560h280v40H20Z" fill="${COR.verde}"/></g></g>
-<g class="a-peca a-p2"><g clip-path="url(#${b})"><path d="M320 200h280v400H320Z" fill="${COR.terra}"/>${pessoa({ x: 346, y: 306, e: 2.28, ...P.caio, roupa: COR.creme2, gola: COR.areia })}</g></g>
-<g class="a-peca a-p3">${losango(250, 110, 250, `fill="${COR.verde}"`)}<path d="M190 104h120M206 118h88" stroke="${COR.creme}" stroke-width="3"/></g>
-<g class="a-peca a-p4">${losango(420, 150, 210, `fill="${COR.creme}" stroke="${COR.terra2}" stroke-width="3"`)}<path d="M372 150h96" stroke="${COR.terra2}" stroke-width="3"/></g>`);
 };
 
 // Ícones de linha, mesma espessura em todo o site.

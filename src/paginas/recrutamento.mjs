@@ -1,5 +1,5 @@
 import { arteRecrutamento } from '../arte.mjs';
-import { botaoWa, titulo, faq, migalhas, relacionados, chamada } from '../componentes.mjs';
+import { botaoWa, titulo, faq, migalhas, relacionados, chamada, foto } from '../componentes.mjs';
 
 export default {
   id: 'recrutamento', arquivo: 'recrutamento-e-selecao.html', assunto: 'recrutamento', temaTopo: 'escuro',
@@ -24,7 +24,7 @@ export default {
 </ul></div></section>
 
 <section class="secao fundo-creme" aria-labelledby="a"><div class="caixa perguntas-grade">
-<div class="fixa" data-revela><h2 id="a" class="titulo-2">Antes de divulgar, respondemos juntos</h2><p>Esse alinhamento evita critérios vagos e torna o processo mais compreensível para todos, inclusive para quem se candidata.</p></div>
+<div class="fixa" data-revela><h2 id="a" class="titulo-2">Antes de divulgar, respondemos juntos</h2><p>Esse alinhamento evita critérios vagos e torna o processo mais compreensível para todos, inclusive para quem se candidata.</p>${foto(r, 'recrutamento', 'Duas mulheres em uma entrevista de trabalho, com computador e anotações sobre a mesa.', [1200, 900], 'foto-arco')}</div>
 <ol class="perguntas">
 <li data-revela>O que essa pessoa vai resolver nos primeiros meses?</li>
 <li data-revela>Quais requisitos são indispensáveis e quais podem ser aprendidos?</li>

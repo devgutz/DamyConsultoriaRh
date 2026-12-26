@@ -1,5 +1,5 @@
 import { arteTreinamento } from '../arte.mjs';
-import { botaoWa, titulo, faq, migalhas, relacionados, chamada } from '../componentes.mjs';
+import { botaoWa, titulo, faq, migalhas, relacionados, chamada, foto } from '../componentes.mjs';
 
 export default {
   id: 'treinamento', arquivo: 'treinamento-e-desenvolvimento.html', assunto: 'treinamento', temaTopo: 'claro',
@@ -30,7 +30,7 @@ ${titulo(['Aprender só vale', 'quando chega', 'à rotina.'], 't', 'titulo-s')}
 </ol></div></section>
 
 <section class="secao" aria-labelledby="b"><div class="caixa beneficios">
-<h2 id="b" class="titulo-2" data-revela>O que esse cuidado traz</h2>
+<div class="beneficios-foto" data-revela><h2 id="b" class="titulo-2">O que esse cuidado traz</h2>${foto(r, 'treinamento', 'Quatro pessoas de uma equipe conversam e sorriem em volta de um tablet.', [1200, 900], 'foto-folha')}</div>
 <div data-revela><h3>Investimento com direção</h3><p>A empresa sabe por que está treinando, quem participa e o que espera observar depois.</p></div>
 <div data-revela><h3>Conteúdo que conversa com o trabalho</h3><p>Exemplos e atividades partem de situações que a equipe reconhece.</p></div>
 <div data-revela><h3>Pessoas mais preparadas para crescer</h3><p>O desenvolvimento deixa de ser um evento isolado e passa a fazer parte da gestão.</p></div>

@@ -1,6 +1,6 @@
 import { servicos } from '../site.config.mjs';
-import { arteHero, arteSobre, artes, ico } from '../arte.mjs';
-import { botaoWa, link, titulo, faq, seletor } from '../componentes.mjs';
+import { arteHero, artes, ico } from '../arte.mjs';
+import { botaoWa, link, titulo, faq, seletor, foto } from '../componentes.mjs';
 
 const desafios = [
   ['Dificuldade em contratar', 'A vaga fica aberta, os candidatos não combinam e cada entrevistador procura uma coisa diferente.', 'Alinhar o perfil e organizar as etapas antes de divulgar.', 1],
@@ -34,7 +34,7 @@ ${titulo(['Pessoas bem', 'desenvolvidas', 'transformam', 'empresas.'], 'hero-t')
 <p class="hero-sub entra">A Damy é uma consultoria de RH para pequenas e médias empresas. Ajudamos a estruturar processos, contratar melhor, desenvolver lideranças e preparar equipes para crescer.</p>
 <div class="acoes entra">${botaoWa('geral', 'Falar com uma consultora', 'botao botao-claro')}${link('#servicos', 'Conhecer nossas soluções', 'link link-claro')}</div>
 </div>
-<div class="hero-arte">${arteHero()}</div>
+<div class="hero-arte">${arteHero(`${r}assets/img/fotos/inicio-700.webp`)}</div>
 </div>
 </section>
 
@@ -60,7 +60,7 @@ ${titulo(['Pessoas bem', 'desenvolvidas', 'transformam', 'empresas.'], 'hero-t')
 
 <section class="secao sobre" id="sobre" aria-labelledby="sob-t">
 <div class="caixa sobre-grade">
-<div class="sobre-arte" data-revela>${arteSobre()}</div>
+<div class="sobre-arte" data-revela>${foto(r, 'sobre', 'Duas mulheres conversam frente a frente em uma mesa junto à janela de um escritório.', [1200, 800], 'foto-petala')}<svg class="sobre-losango" viewBox="0 0 170 100" aria-hidden="true"><path d="M0 50 85 0 170 50 85 100Z"/></svg></div>
 <div class="sobre-texto">
 <h2 id="sob-t" class="titulo-2" data-revela>Antes de propor, a gente escuta.</h2>
 <p class="grande" data-revela>Para a Damy, cuidar das pessoas também é cuidar do futuro da empresa. E isso começa por entender como ela funciona hoje.</p>

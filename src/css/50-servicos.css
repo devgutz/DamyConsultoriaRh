@@ -106,7 +106,7 @@
   .degraus li { border-radius: 50% 50% 0 0 / 9rem 9rem 0 0; padding: 6rem 1.75rem 2rem; min-height: 24rem; text-align: left; }
   .degraus li:nth-child(2) { min-height: 27.5rem; } .degraus li:nth-child(3) { min-height: 31rem; } .degraus li:nth-child(4) { min-height: 34.5rem; }
   .beneficios { grid-template-columns: 1.2fr 1fr; }
-  .beneficios h2 { grid-row: span 3; }
+  .beneficios-foto { grid-row: span 3; }
 }
 
 /* Lideranças */

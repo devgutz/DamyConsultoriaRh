@@ -1,5 +1,5 @@
 import { arteEstruturacao } from '../arte.mjs';
-import { botaoWa, titulo, faq, migalhas, relacionados, chamada } from '../componentes.mjs';
+import { botaoWa, titulo, faq, migalhas, relacionados, chamada, foto } from '../componentes.mjs';
 
 const comparacao = [
   ['Cada gestor contrata, orienta e desliga do seu jeito.', 'Rotinas descritas, com começo, meio e responsável.'],
@@ -28,7 +28,7 @@ ${titulo(['Um RH que funciona', 'sem depender', 'de improviso.'], 't', 'titulo-s
 </div></section>
 
 <section class="secao fundo-salvia" aria-labelledby="b"><div class="caixa pilha-grade">
-<div class="fixa" data-revela><h2 id="b" class="titulo-2">O que organizamos</h2><p>A estruturação não parte de um modelo pronto. Parte da forma como a empresa opera hoje.</p></div>
+<div class="fixa" data-revela><h2 id="b" class="titulo-2">O que organizamos</h2><p>A estruturação não parte de um modelo pronto. Parte da forma como a empresa opera hoje.</p>${foto(r, 'estruturacao', 'Equipe reunida enquanto uma mulher organiza notas adesivas na parede.', [1200, 900], 'foto-folha')}</div>
 <div class="pilha">
 <article data-revela><h3>Rotinas</h3><p>Levantamos como acontecem admissões, integrações, conversas de acompanhamento e outras rotinas de pessoas. Identificamos onde há etapas pouco claras ou decisões que dependem de uma só pessoa.</p></article>
 <article data-revela><h3>Papéis</h3><p>Definimos quem conduz, quem aprova e quem precisa ser informado, para que lideranças e áreas de apoio trabalhem com a mesma referência.</p></article>
