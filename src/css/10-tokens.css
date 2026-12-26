@@ -1,0 +1,50 @@
+/* Identidade: cores, tipografia, espaçamentos e tempos. Tudo parte daqui. */
+@font-face { font-family: "Playfair Display"; src: url("../fonts/playfair-display.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Manrope; src: url("../fonts/manrope.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+/* Reservas com métricas próximas, para a troca de fonte não deslocar o layout. */
+@font-face { font-family: "Reserva Titulo"; src: local("Georgia"), local("Times New Roman"); size-adjust: 104%; ascent-override: 104%; descent-override: 24%; line-gap-override: 0%; }
+@font-face { font-family: "Reserva Texto"; src: local("Arial"), local("Helvetica"); size-adjust: 103%; ascent-override: 103%; descent-override: 29%; line-gap-override: 0%; }
+
+:root {
+  --verde-950: #14231d;
+  --verde-900: #20352d;
+  --verde-800: #29473b;
+  --verde-700: #3d5f50;
+  --salvia-500: #839b89;
+  --salvia-300: #b4c4b6;
+  --salvia-200: #dfe6dc;
+  --creme-50: #fffdf8;
+  --creme-100: #fbf8f1;
+  --creme-200: #f5f0e6;
+  --creme-300: #ebe2d1;
+  --areia: #d8bd90;
+  --terra-700: #7e402d;
+  --terra-600: #98503a;
+  --terra-500: #b86f53;
+  --terra-300: #e6ad92;
+  --terra-200: #e7c9ba;
+
+  --texto: var(--verde-900);
+  --texto-2: #4a5d54;
+  --linha: rgb(32 53 45 / .18);
+  --linha-clara: rgb(245 240 230 / .24);
+
+  --f-titulo: "Playfair Display", "Reserva Titulo", Georgia, serif;
+  --f-texto: Manrope, "Reserva Texto", system-ui, sans-serif;
+  --t-1: clamp(2.35rem, 1rem + 5.2vw, 5.6rem);
+  --t-1s: clamp(2.3rem, 1.1rem + 4.4vw, 4.9rem);
+  --t-2: clamp(1.9rem, 1.2rem + 2.6vw, 3.4rem);
+  --t-3: clamp(1.45rem, 1.2rem + 1vw, 2rem);
+  --t-g: clamp(1.15rem, 1.05rem + .5vw, 1.4rem);
+
+  --e-secao: clamp(4.5rem, 3rem + 7vw, 9rem);
+  --e-coluna: clamp(2rem, 1rem + 4vw, 6rem);
+  --margem: clamp(1.15rem, .4rem + 3.2vw, 4rem);
+  --raio: 1.25rem;
+  --sombra: 0 1.5rem 3.5rem -1.5rem rgb(20 35 29 / .35);
+
+  --curva: cubic-bezier(.2, .7, .15, 1);
+  --rapido: .25s;
+  --medio: .6s;
+  --topo-h: 5rem;
+}

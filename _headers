@@ -1,0 +1,18 @@
+# Lido por Cloudflare Pages e Netlify. O GitHub Pages ignora este arquivo e não permite cabeçalhos próprios.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000
+
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/css/site.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/js/site.js
+  Cache-Control: public, max-age=31536000, immutable
